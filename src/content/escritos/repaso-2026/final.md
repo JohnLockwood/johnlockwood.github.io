@@ -1,3 +1,8 @@
+---
+title: Un repaso de 2026
+date: 2026-11-30
+---
+
 # Un repaso de 2026
 
 Antier fue el "Black Friday", y escribo este artículo en mi nuevo MacBook Air, una compra que había estado posponiendo por un par de años.  Sin embargo, temo que me pasé el viernes con el espíritu consumista.  Además, tengo tantos frentes abiertos en mi estudio de español que me siento un poquito estresado.

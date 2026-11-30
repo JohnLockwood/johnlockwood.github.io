@@ -1,3 +1,8 @@
+---
+title: Por qué estamos aquí
+date: 2026-11-23
+---
+
 # Por qué estamos aquí
 
 ¿Otro sitio web?  ¿Me estás tomando el pelo?

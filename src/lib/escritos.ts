@@ -31,5 +31,9 @@ export async function getEscritos() {
       return rank(a.id) - rank(b.id) || a.id.localeCompare(b.id);
     });
     return { slug, title, metadata: primary.data, sections };
-  }).sort((a, b) => a.slug.localeCompare(b.slug));
+  }).sort((a, b) => {
+    const aDate = a.metadata.date?.getTime() ?? -Infinity;
+    const bDate = b.metadata.date?.getTime() ?? -Infinity;
+    return aDate === bDate ? a.slug.localeCompare(b.slug) : bDate - aDate;
+  });
 }
