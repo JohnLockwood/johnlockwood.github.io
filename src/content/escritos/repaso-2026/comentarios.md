@@ -48,3 +48,20 @@
 1. Check the time markers so the Black Friday opening and the November 29 reading milestone fit together.
 2. Practice the three verb patterns that matter most here: *mientras lo leía*, *espero que me haya ayudado* and *es probable que haya terminado*.
 3. Make one final pass for written dates, book-title capitalization and punctuation. Keep the Walmart punch line and the resurrection image.
+
+### Remaining comments on final.md
+
+*Follow-up by Codex on “Un repaso de 2026,” November 30, 2026.*
+
+**Naturalness — idiomatic revision recommended**
+
+- **“He estado trabajando duro en mi español” → “He estado trabajando duro para mejorar mi español”.** This gives the effort a clear goal.
+- **“Para un primer libro en español, fue una elección demasiado ambiciosa” → “Fue una elección demasiado ambiciosa para mi primer libro en español”.** Putting *mi primer libro* after *ambiciosa* makes the joke about your own choice more direct.
+- **“Espero que me haya ayudado mucho con mi habilidad conversacional” → “Espero que me haya ayudado mucho a conversar con más soltura”.** This names the change you hope to see. If you already feel the improvement, *Creo que me ha ayudado…* expresses that judgment.
+- **“El libro que quería de allá”.** If you mean you wanted to bring it home from Colombia, use “el libro que quería traerme de allá”. If you simply wanted that particular book, “el libro que quería” is enough.
+
+**Alternative — optional**
+
+- **“Este año lo he resucitado bien”.** “Este año lo he resucitado” lets the resurrection joke land on the verb. *Yacía* sets up the joke with a deliberately literary touch.
+
+For a final pass, I’d prioritize *conversar con más soltura* and clarify what *de allá* means. The Walmart punch line and “¡Ya lo empecé!” land well.
