@@ -44,3 +44,25 @@ The schedule makes the central joke concrete. The half hour of German is the fun
 1. Practice *dedicar tiempo a escribir* for time you plan to spend and *llevar tiempo escribiendo* for time already spent on an ongoing activity.
 2. Keep *atiborrar* and try the construction *atiborrar algo de algo*.
 3. Read the last list item aloud after fixing its agreement. It should sound like one more thing piling onto the schedule before the abrupt close.
+
+### Remaining comments on final.md
+
+*Follow-up by Codex on “Cómo me excedo,” December 4, 2026.*
+
+**Errors — correction needed**
+
+- **“Hoy no dedicaré mucho tiempo escribiendo” → “Hoy no dedicaré mucho tiempo a escribir”.** Use *dedicar tiempo a + infinitivo* for the activity you’re giving time to. You can shorten the reason to “porque no tengo mucho” if you want to avoid repeating *tiempo*.
+- **“(Llevo varias semanas en leyéndolo  hasta ahora).” → “Llevo varias semanas leyéndolo.”** Use *llevar + duración + gerundio* without *en*. The present-tense construction already measures the time up to now, so *hasta ahora* is redundant. A separate sentence keeps the list item easy to read.
+- **“Lingq” → “LingQ”.** Use the app’s capitalization.
+- **“que tenga en el día -- no muchas en si mismas, pero se suman a todo lo anterior” → “que tenga ese día. No son muchas, pero se suman a todo lo anterior.”** The second sentence gives the plural comment room to breathe after *cualquier otra reunión o cita*. If you keep *en sí mismas*, reflexive *sí* takes an accent and the aside takes a Spanish em dash.
+
+**Naturalness — idiomatic revision recommended**
+
+- **“Pero de vez en cuando o puede causarme estrés o puede arruinar…” → “Pero de vez en cuando puede causarme estrés o arruinar…”.** Letting *puede* govern both verbs makes the alternatives easier to read. *Causarme estrés* and *la diversión inherente al estudio de idiomas* both work in the revision.
+
+**Alternatives — optional**
+
+- **“Actualmente estudio español de una manera formal”.** “Estudio español de manera formal” is leaner in a list already framed as your current routine.
+- Italics would help readers pick out the titles *El País* and *Historia de Colombia y sus oligarquías*.
+
+For the final pass, prioritize the two time constructions. “Atiborrando mi agenda de actividades y ejercicios de idiomas” uses the other target expression successfully. The German joke and “se acabó el tiempo” still land.
