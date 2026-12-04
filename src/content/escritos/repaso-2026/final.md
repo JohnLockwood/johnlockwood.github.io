@@ -5,6 +5,7 @@ date: 2026-11-30
 
 # Un repaso de 2026
 
+This needs to be removed -- testing.  
 Antier fue el "Black Friday", y escribo este artículo en mi nuevo MacBook Air, una compra que había estado posponiendo por un par de años.  Sin embargo, temo que me pasé el viernes con el espíritu consumista.  Además, tengo tantos frentes abiertos en mi estudio de español que me siento un poquito estresado.
 
 Por eso quizás vale la pena dar un paso atrás para repasar el progreso que ya he hecho este año, porque la verdad es que he estado trabajando duro en mi español.  En mi diario, por ejemplo, leo que terminé *La sombra del viento* el 30 de abril de 2026.  Para un primer libro en español, fue una elección demasiado ambiciosa, pero cometí el error de hacerle caso al internet.  Mientras lo leía, empecé a charlar con otros a través de BaseLang.  Espero que me haya ayudado mucho con mi habilidad conversacional. A principios de mayo, empecé otro libro —más a mi nivel esta vez—: *El mundo de Yarek* de Elia Barceló y este año también leí su novela *Consecuencias naturales*.  Es probable que haya terminado los dos en menos tiempo del que tardé en leer solo *La sombra del viento*.
