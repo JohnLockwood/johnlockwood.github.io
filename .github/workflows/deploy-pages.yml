@@ -2,7 +2,7 @@ name: Deploy Astro to GitHub Pages
 
 on:
   push:
-    branches: [astro-migration]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -17,13 +17,13 @@ env:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/astro-migration'
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     permissions:
       contents: read
       pages: read
     steps:
-      - name: Check out migration branch
+      - name: Check out master
         uses: actions/checkout@v4
 
       - name: Set up Node
